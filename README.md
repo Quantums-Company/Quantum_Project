@@ -26,18 +26,18 @@ The application runs as an interactive **terminal application**. Its presenters 
 
 ## Features
 
-| Area                       | What it does                                                                                                                          |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| **Data management**        | Create, read, update and delete warehouses, routes, vehicles and packages, with validation at the boundary.                           |
-| **Shortest route**         | Dijkstra over the warehouse graph, with route legs, total distance and delay.                                                         |
-| **Route analysis**         | Fewest-hops routing (uni- and bidirectional BFS), all-pairs shortest paths and hub-link verification.                                 |
-| **Cargo optimisation**     | 0/1 Knapsack (weight, and weight + volume) to choose the best load for a vehicle.                                                     |
-| **Classification**         | K-Nearest-Neighbors with min–max feature normalisation to assign a package to a delivery sector.                                      |
-| **Pricing**                | Strategy pattern for shipping modes (eco, express, fragile) with Decorator add-ons (cold chain, express insurance, fragile handling). |
-| **Dispatch and shipments** | Dispatch processors, a shipment state machine (created → assigned → in transit → delivered / failed) and delivery estimates.          |
-| **Fleet planning**         | Consistent-hashing ring for assigning vehicles and coverage analysis.                                                                 |
-| **Telemetry**              | Live simulated vehicle telemetry as a `Flow`, delay alerts and debounced search.                                                      |
-| **Analytics**              | System overview and warehouse reports, including the hub hierarchy tree.                                                              |
+| Area                       | What it does                                                                                                                           |
+|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| **Data management**        | Create, read, update and delete warehouses, routes, vehicles and packages, with validation at the boundary.                            |
+| **Shortest route**         | Dijkstra over the warehouse graph, with route legs, total distance and delay.                                                          |
+| **Route analysis**         | Fewest-hops routing (uni- and bidirectional BFS), all-pairs shortest paths and hub-link verification.                                  |
+| **Cargo optimisation**     | 0/1 Knapsack (weight, and weight + volume) to choose the best load for a vehicle.                                                      |
+| **Classification**         | K-Nearest-Neighbors with min–max feature normalisation to assign a package to a delivery sector.                                       |
+| **Pricing**                | Strategy pattern for shipping modes (eco, express, fragile) with Decorator add-ons (cold chain, express insurance, fragile handling).  |
+| **Dispatch and shipments** | Dispatch processors, a shipment state machine (created → assigned → in transit → delivered / failed) and delivery estimates.           |
+| **Fleet planning**         | Consistent-hashing ring for assigning vehicles and coverage analysis.                                                                  |
+| **Telemetry**              | Live simulated vehicle telemetry as a `Flow`, delay alerts and debounced search.                                                       |
+| **Analytics**              | System overview and warehouse reports, including the hub hierarchy tree.                                                               |
 
 ## Architecture
 
