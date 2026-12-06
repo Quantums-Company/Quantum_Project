@@ -38,7 +38,6 @@ The application runs as an interactive **terminal application**. Its presenters 
 | **Fleet planning**         | Consistent-hashing ring for assigning vehicles and coverage analysis.                                                                  |
 | **Telemetry**              | Live simulated vehicle telemetry as a `Flow`, delay alerts and debounced search.                                                       |
 | **Analytics**              | System overview and warehouse reports, including the hub hierarchy tree.                                                               |
-| **Spatial indexing**       | Geohash Base32 encoding, 8-neighbor cell lookups and in-memory spatial indexing ([Geohash Documentation](geohash_documentation.md)).   |
 
 ## Architecture
 
